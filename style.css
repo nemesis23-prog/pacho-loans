@@ -1,0 +1,157 @@
+/* Reset and font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'poppins', 
+}
+
+body {
+  background-color: #f0f4f8;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Login Section */
+#login-section {
+ 
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+#login-section h2 {
+  margin-bottom: 20px;
+  color: #0b3954;
+
+}
+
+
+#login-section input {
+  width: 90%;
+  padding: 10px 15px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+#login-section button {
+  margin: 10px 5px;
+  padding: 10px 20px;
+  border: none;
+  background-color: #0b3954;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#login-section button:hover {
+  background-color: #d0ff98;
+}
+
+/* Loan Tracker Section */
+#loan-tracker {
+  background-color: #fff;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 700px;
+}
+
+#loan-tracker h2 {
+  margin-bottom: 15px;
+  color: #0b3954;
+}
+
+#loan-tracker input {
+  padding: 10px 15px;
+  margin: 8px 5px 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+#add-loan-btn {
+  padding: 10px 20px;
+  border: none;
+  background-color: #0b3954;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+#add-loan-btn:hover {
+  background-color: #d0ff98;
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #0b3954;
+  color: #fff;
+}
+
+tr:hover {
+  background-color: #fd0ff98;
+}
+
+button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #14a76c;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #d0ff98;
+}
+
+/* Logout Button */
+#logout-btn {
+  margin-top: 20px;
+  background-color: #d9534f;
+}
+
+#logout-btn:hover {
+  background-color: #d0ff98;
+}
+
+/* Responsive Design */
+@media(max-width: 768px){
+  #loan-tracker, #login-section {
+    width: 100%;
+    padding: 20px;
+  }
+
+  #loan-tracker input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
